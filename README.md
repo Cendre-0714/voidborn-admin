@@ -1,6 +1,6 @@
 # 枯昼运营后台（shiguang-admin）
 
-枯昼（shiguang-box）的运营管理界面：仪表盘、上游校准、模块管理、更新日志。
+枯昼（shiguang-box）的运营管理界面：仪表盘、模块管理、更新日志。
 
 ## 来源与许可
 
@@ -16,4 +16,4 @@ npm run build   # 构建到 dist/
 
 ## 数据说明
 
-仪表盘/上游/模块/日志数据在 `src/data/site.js`，目前为静态占位（2026-12-14 校准记录），后续可接 GitHub API 与 skydata/skyevent 接口实时拉取。登录页为本地演示入口，未接鉴权，部署前请接自己的登录校验。
+仪表盘/模块/日志数据在 `src/data/site.js`，目前为静态占位（2026-12-14 校准记录），后续可接 GitHub API 与 skydata/skyevent 接口实时拉取。登录页为本地演示入口，未接鉴权，部署前请接自己的登录校验。

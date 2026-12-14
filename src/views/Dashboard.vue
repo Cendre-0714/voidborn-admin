@@ -3,9 +3,9 @@
     <h2 class="page-title">仪表盘</h2>
     <el-row :gutter="16">
       <el-col :span="6"><el-card><div class="num">{{ modules.length }}</div><div class="label">功能模块</div></el-card></el-col>
-      <el-col :span="6"><el-card><div class="num">{{ upstreams.length }}</div><div class="label">上游数据源</div></el-card></el-col>
+      <el-col :span="6"><el-card><div class="num">{{ changelog.length }}</div><div class="label">更新记录</div></el-card></el-col>
       <el-col :span="6"><el-card><div class="num">{{ site.version }}</div><div class="label">当前版本（缓存）</div></el-card></el-col>
-      <el-col :span="6"><el-card><div class="num">{{ pending }}</div><div class="label">待处理上游</div></el-card></el-col>
+      <el-col :span="6"><el-card><div class="num">{{ site.operator }}</div><div class="label">运营</div></el-card></el-col>
     </el-row>
     <el-card style="margin-top:16px">
       <div slot="header">站点</div>
@@ -17,11 +17,10 @@
   </div>
 </template>
 <script>
-import { SITE, UPSTREAMS, MODULES } from "@/data/site"
+import { SITE, MODULES, CHANGELOG } from "@/data/site"
 export default {
   name: "Dashboard",
-  data: () => ({ site: SITE, upstreams: UPSTREAMS, modules: MODULES }),
-  computed: { pending() { return this.upstreams.filter(u => u.tone !== "success").length } },
+  data: () => ({ site: SITE, modules: MODULES, changelog: CHANGELOG }),
 }
 </script>
 <style scoped>

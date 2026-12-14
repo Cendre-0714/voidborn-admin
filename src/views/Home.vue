@@ -4,7 +4,6 @@
       <div class="brand"><div class="brand-name">枯昼</div><div class="brand-sub">shiguang-box · KIYA</div></div>
       <el-menu :default-active="$route.path" router background-color="transparent" text-color="var(--text-color-secondary)" active-text-color="var(--primary-color)">
         <el-menu-item index="/dashboard"><svg-icon icon-class="dashboard" class="menu-icon" />仪表盘</el-menu-item>
-        <el-menu-item index="/upstream"><svg-icon icon-class="refresh" class="menu-icon" />上游校准</el-menu-item>
         <el-menu-item index="/modules"><svg-icon icon-class="plugin" class="menu-icon" />模块管理</el-menu-item>
         <el-menu-item index="/changelog"><svg-icon icon-class="notebook" class="menu-icon" />更新日志</el-menu-item>
       </el-menu>
