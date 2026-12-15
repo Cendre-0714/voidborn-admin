@@ -1,7 +1,7 @@
 <template>
   <el-container style="min-height:100vh;background:var(--bg-color)">
     <el-aside width="220px" style="background:var(--bg-color-secondary)">
-      <div class="brand"><div class="brand-name">枯昼</div><div class="brand-sub">shiguang-box · KIYA</div></div>
+      <div class="brand"><div class="brand-name">Voidborn</div><div class="brand-sub">shiguang-box · KIYA</div></div>
       <el-menu :default-active="$route.path" router background-color="transparent" text-color="var(--text-color-secondary)" active-text-color="var(--primary-color)">
         <el-menu-item index="/dashboard"><svg-icon icon-class="dashboard" class="menu-icon" />仪表盘</el-menu-item>
         <el-menu-item index="/modules"><svg-icon icon-class="plugin" class="menu-icon" />模块管理</el-menu-item>
@@ -9,7 +9,7 @@
       </el-menu>
     </el-aside>
     <el-container>
-      <el-header class="topbar"><span>枯昼运营后台</span><el-button type="text" @click="logout">退出</el-button></el-header>
+      <el-header class="topbar"><span>Voidborn运营后台</span><el-button type="text" @click="logout">退出</el-button></el-header>
       <el-main><router-view /></el-main>
     </el-container>
   </el-container>

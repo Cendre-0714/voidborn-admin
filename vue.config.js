@@ -22,7 +22,7 @@ module.exports = {
   },
   chainWebpack: (config) => {
     config.plugin("html").tap((args) => {
-      args[0].title = "枯昼运营后台"
+      args[0].title = "Voidborn运营后台"
       return args
     })
 

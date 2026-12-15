@@ -1,10 +1,10 @@
-# 枯昼运营后台（shiguang-admin）
+# Voidborn运营后台（shiguang-admin）
 
-枯昼（shiguang-box）的运营管理界面：仪表盘、模块管理、更新日志。
+Voidborn（shiguang-box）的运营管理界面：仪表盘、模块管理、更新日志。
 
 ## 来源与许可
 
-本项目基于 [zhenxun_bot_webui](https://github.com/zhenxun-org/zhenxun_bot_webui)（绪山真寻 Bot 可视化前端，Vue 2 + Element UI）修改：替换品牌与主题、删除 Bot 相关页面、改为枯昼运营页面。遵循原项目 **AGPL-3.0** 许可，LICENSE 原样保留。
+本项目基于 [zhenxun_bot_webui](https://github.com/zhenxun-org/zhenxun_bot_webui)（绪山真寻 Bot 可视化前端，Vue 2 + Element UI）修改：替换品牌与主题、删除 Bot 相关页面、改为Voidborn运营页面。遵循原项目 **AGPL-3.0** 许可，LICENSE 原样保留。
 
 ## 运行
 

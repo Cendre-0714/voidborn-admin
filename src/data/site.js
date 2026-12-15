@@ -1,16 +1,16 @@
-// 枯昼运营后台静态数据（与枯昼现状同步于 2026-12-15，后续可接 GitHub API / skydata 接口实时拉取）
+// Voidborn运营后台静态数据（与Voidborn现状同步于 2026-12-15，后续可接 GitHub API / skydata 接口实时拉取）
 export const SITE = {
-  name: "枯昼",
+  name: "Voidborn",
   en: "shiguang-box",
   operator: "KIYA",
-  version: "v228",
-  appVersion: "2026.12.15.5",
+  version: "v230",
+  appVersion: "2026.12.15.7",
   url: "https://hly-0601.github.io/shiguang-box/",
   repo: "https://github.com/HLY-0601/shiguang-box",
   adminRepo: "https://github.com/zhiyi799/shiguang-admin",
 }
 
-// 与枯昼 features/ 目录一一对应（46 个，2026-12-15 核对）
+// 与Voidborn features/ 目录一一对应（46 个，2026-12-15 核对）
 const MODULE_DESC = {
   "sky-strings": "游戏内文本查询（2026-12-14 新增，14 语言）",
   "tai-score": "乐谱（含远程曲库搜索，2026-12-14 新增）",
@@ -26,6 +26,8 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-15", title: "2026.12.15.7 改名 Voidborn", detail: "全站品牌改 Voidborn，仓名/网址/本地数据不变；缓存 v230" },
+  { date: "2026-12-15", title: "2026.12.15.6 弹窗可见修复", detail: "入场动画后剥 inline transform，fixed 弹窗不再被捕获到页面中间" },
   { date: "2026-12-15", title: "2026.12.15.5 先祖树弹窗居中", detail: "打开即在屏幕正中间，顺带修弹窗被侧栏盖住；缓存 v228" },
   { date: "2026-12-15", title: "2026.12.15.4 先祖树弹窗滚动归零", detail: "每次打开从树顶开始，不再停在上次位置" },
   { date: "2026-12-15", title: "2026.12.15.3 动效闪烁修复", detail: "anime.js CDN 150ms 超时竞速，超时走本地降级，防二次入场闪烁" },
