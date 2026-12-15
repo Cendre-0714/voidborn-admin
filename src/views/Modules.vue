@@ -5,6 +5,7 @@
     <el-table :data="filtered" stripe>
       <el-table-column prop="id" label="模块" />
       <el-table-column prop="path" label="路径" />
+      <el-table-column prop="desc" label="说明" />
       <el-table-column label="状态"><template><el-tag type="success" size="small">上线</el-tag></template></el-table-column>
     </el-table>
   </div>

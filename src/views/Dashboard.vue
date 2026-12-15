@@ -9,7 +9,7 @@
     </el-row>
     <el-card style="margin-top:16px">
       <div slot="header">站点</div>
-      <p>{{ site.name }}（{{ site.en }}）· 运营：{{ site.operator }}</p>
+      <p>{{ site.name }}（{{ site.en }}）· 运营：{{ site.operator }} · 版本 {{ site.appVersion }}（缓存 {{ site.version }}）</p>
       <p><a :href="site.url" target="_blank">{{ site.url }}</a></p>
       <p><a :href="site.repo" target="_blank">{{ site.repo }}</a></p>
       <p class="muted">本页数据为静态占位，后续可接 GitHub API 实时拉取。</p>
