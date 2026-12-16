@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v249",
-  appVersion: "2026.12.16.1",
+  version: "v250",
+  appVersion: "2026.12.16.2",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-16", title: "2026.12.16.2 移除亚文化贴纸风", detail: "去掉梦核/亚文化贴纸风样式，恢复原版外观，染料计算器等功能保留；缓存 v250" },
   { date: "2026-12-16", title: "2026.12.16.1 染料计算器", detail: "新增染料计算：合成消耗 40、拾取上限 3960，大/中/小染色植物产出 26/10/3，彩色蜡烛获取上限倍率 1.2；缓存 v249" },
   { date: "2026-12-15", title: "2026.12.15.25 旧路径修复", detail: "改名后 75 处物品图旧绝对路径改相对路径、3 处旧网址换新，坏图修复；缓存 v248" },
   { date: "2026-12-15", title: "2026.12.15.24 兑换树一键全选", detail: "计算器本组/单先祖全选全不选，先祖树弹窗一键全选；缓存 v247" },
