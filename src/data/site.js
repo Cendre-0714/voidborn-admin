@@ -1,10 +1,10 @@
-// Voidborn运营后台静态数据（与Voidborn现状同步于 2026-12-15，后续可接 GitHub API / skydata 接口实时拉取）
+// Voidborn运营后台静态数据（与Voidborn现状同步于 2026-12-16，后续可接 GitHub API / skydata 接口实时拉取）
 export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v248",
-  appVersion: "2026.12.15.25",
+  version: "v249",
+  appVersion: "2026.12.16.1",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-16", title: "2026.12.16.1 染料计算器", detail: "新增染料计算：合成消耗 40、拾取上限 3960，大/中/小染色植物产出 26/10/3，彩色蜡烛获取上限倍率 1.2；缓存 v249" },
   { date: "2026-12-15", title: "2026.12.15.25 旧路径修复", detail: "改名后 75 处物品图旧绝对路径改相对路径、3 处旧网址换新，坏图修复；缓存 v248" },
   { date: "2026-12-15", title: "2026.12.15.24 兑换树一键全选", detail: "计算器本组/单先祖全选全不选，先祖树弹窗一键全选；缓存 v247" },
   { date: "2026-12-15", title: "2026.12.15.23 季节先祖自查", detail: "已复刻价上网核对 Sky Wiki、未复刻季蜡价，爱心/升华/季心花费完整显示；缓存 v246" },
