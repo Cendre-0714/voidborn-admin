@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v251",
-  appVersion: "2026.12.16.3",
+  version: "v252",
+  appVersion: "2026.12.16.4",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-16", title: "2026.12.16.4 SkyGame-Data 1.5.8 + Mischief 改名", detail: "跟上游 PR #152 商店改名 Mischief Prop Box；1.5.8 三修正：珍珠常驻商店、Days of Love 2022 结束日改 02-22、Days of Giving 2026 官方日历链接；缓存 v252" },
   { date: "2026-12-16", title: "2026.12.16.3 Timid Bookworm 确定来访", detail: "内向的读书家 12月17日~21日复刻由预测改确定来访（tai-hub 上游确认）；缓存 v251" },
   { date: "2026-12-16", title: "2026.12.16.2 移除亚文化贴纸风", detail: "去掉梦核/亚文化贴纸风样式，恢复原版外观，染料计算器等功能保留；缓存 v250" },
   { date: "2026-12-16", title: "2026.12.16.1 染料计算器", detail: "新增染料计算：合成消耗 40、拾取上限 3960，大/中/小染色植物产出 26/10/3，彩色蜡烛获取上限倍率 1.2；缓存 v249" },
