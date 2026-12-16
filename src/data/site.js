@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v247",
-  appVersion: "2026.12.15.24",
+  version: "v248",
+  appVersion: "2026.12.15.25",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-15", title: "2026.12.15.25 旧路径修复", detail: "改名后 75 处物品图旧绝对路径改相对路径、3 处旧网址换新，坏图修复；缓存 v248" },
   { date: "2026-12-15", title: "2026.12.15.24 兑换树一键全选", detail: "计算器本组/单先祖全选全不选，先祖树弹窗一键全选；缓存 v247" },
   { date: "2026-12-15", title: "2026.12.15.23 季节先祖自查", detail: "已复刻价上网核对 Sky Wiki、未复刻季蜡价，爱心/升华/季心花费完整显示；缓存 v246" },
   { date: "2026-12-15", title: "2026.12.15.22 计算器全件自查", detail: "修 Lv.6 节点解锁不了、活动货币节点标价；缓存 v245" },
