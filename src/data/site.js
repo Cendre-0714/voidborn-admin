@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v256",
-  appVersion: "2026.12.16.8",
+  version: "v257",
+  appVersion: "2026.12.16.9",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-16", title: "2026.12.16.9 删除坏图标条目", detail: "时尚阔腿牛仔裤套装图标为商店横幅截屏裁图（灰色拱门），按用户要求删条目不换图；全图鉴1302件扫描无其他坏图标；缓存 v257" },
   { date: "2026-12-16", title: "2026.12.16.8 宴会粉色背带裤图标修正", detail: "截屏裁图（带 New 字、截断）换正式完整图标 CharSkyKid_Body_FeastAttireTrousers，物品管理与服饰图鉴同步；缓存 v256" },
   { date: "2026-12-16", title: "2026.12.16.7 图鉴去掉汇聚季罐子", detail: "物品管理与服饰图鉴删汇聚季罐子道具3点，宴会粉背带裤保留；缓存 v255" },
   { date: "2026-12-16", title: "2026.12.16.6 服饰图鉴看不见修复", detail: "图鉴数据改自托管（原 jsDelivr 拉不到永远加载中），失败可重试；宴会粉背带裤补入图鉴页；缓存 v254" },
