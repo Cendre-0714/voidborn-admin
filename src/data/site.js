@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v265",
-  appVersion: "2026.12.17.5",
+  version: "v266",
+  appVersion: "2026.12.17.6",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-17", title: "2026.12.17.6 毕业礼并入已绝版", detail: "按用户口径毕业礼/吊坠100件并入「已绝版」（共111件），联动限定未返场46件保留单独档；缓存 v266" },
   { date: "2026-12-17", title: "2026.12.17.5 绝版判定二次核对", detail: "物品出处溯源绝版三档拆分：毕业礼/吊坠100件改「毕业礼未返场」（官方称计划以其他方式带回）、联动限定46件改「联动限定未返场」、小王子/九色鹿/中国绊爱/网易云已返场联动非毕业礼14件改等复刻、真绝版只剩周年编号等11件，入手未确认13件不再显示绝版；秘密区域/常驻商店礼包5件改常驻；缓存 v265" },
   { date: "2026-12-17", title: "2026.12.17.3 物品出处溯源", detail: "图鉴全件1328件点开看来源（哪季/活动/先祖/商店）、价格与现在还能不能拿（常驻/复刻中/活动进行中/等复刻/已绝版），按状态与分类筛选、按名字季节先祖搜索；缓存 v263；绝版判定全量核对修正43件（214→171）" },
   { date: "2026-12-16", title: "2026.12.16.12 衣橱拼搭", detail: "从图鉴全件按槽位（发型/帽子/头饰/面具/脸饰/颈饰/斗篷/服装/鞋/道具）各选一件拼穿搭卡，可保存多套、随机一套、导出 PNG 分享，不限已拥有；缓存 v260" },
