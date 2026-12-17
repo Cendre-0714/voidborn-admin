@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v267",
-  appVersion: "2026.12.17.7",
+  version: "v268",
+  appVersion: "2026.12.17.8",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-17", title: "2026.12.17.8 价格表id错位修正", detail: "价格表8条id错位修正：向日葵连衣裙150点/向日葵领结50点/向日葵发箍10点/四叶草发饰20点/腮红面饰23票/时尚蓬松外套$12.99/时尚蝴蝶发夹$4.99归位正确物品，峡谷长老面饰重复价格条目删除，时尚蝴蝶结领结与时尚紫斗篷不再挂错价；缓存 v268" },
   { date: "2026-12-17", title: "2026.12.17.7 白色睫毛来源修正", detail: "白色睫毛面具来源分服务器写清（国际服露营日礼包/国服儿童节回归童真礼包），三条重复条目合并为一条；梵高季毕业礼4件（发型/斗篷/茶桌/吊坠）中文名统一带「终极」；缓存 v267" },
   { date: "2026-12-17", title: "2026.12.17.6 毕业礼并入已绝版", detail: "按用户口径毕业礼/吊坠100件并入「已绝版」（共111件），联动限定未返场46件保留单独档；缓存 v266" },
   { date: "2026-12-17", title: "2026.12.17.5 绝版判定二次核对", detail: "物品出处溯源绝版三档拆分：毕业礼/吊坠100件改「毕业礼未返场」（官方称计划以其他方式带回）、联动限定46件改「联动限定未返场」、小王子/九色鹿/中国绊爱/网易云已返场联动非毕业礼14件改等复刻、真绝版只剩周年编号等11件，入手未确认13件不再显示绝版；秘密区域/常驻商店礼包5件改常驻；缓存 v265" },
