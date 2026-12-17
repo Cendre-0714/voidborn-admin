@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v261",
-  appVersion: "2026.12.17.1",
+  version: "v262",
+  appVersion: "2026.12.17.2",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,7 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
-  { date: "2026-12-17", title: "2026.12.17.1 物品出处溯源", detail: "图鉴全件1328件点开看来源（哪季/活动/先祖/商店）、价格与现在还能不能拿（常驻/复刻中/活动进行中/等复刻/已绝版），按状态与分类筛选、按名字季节先祖搜索；缓存 v261" },
+  { date: "2026-12-17", title: "2026.12.17.2 物品出处溯源", detail: "图鉴全件1328件点开看来源（哪季/活动/先祖/商店）、价格与现在还能不能拿（常驻/复刻中/活动进行中/等复刻/已绝版），按状态与分类筛选、按名字季节先祖搜索；缓存 v262；绝版判定全量核对修正43件（214→171）" },
   { date: "2026-12-16", title: "2026.12.16.12 衣橱拼搭", detail: "从图鉴全件按槽位（发型/帽子/头饰/面具/脸饰/颈饰/斗篷/服装/鞋/道具）各选一件拼穿搭卡，可保存多套、随机一套、导出 PNG 分享，不限已拥有；缓存 v260" },
   { date: "2026-12-16", title: "2026.12.16.11 永久翼/光翼清单", detail: "逐先祖勾永久翼（季节143+常驻49翼）、按地图勾光翼点位124个，汇总已领/总数/斗篷等级，勾选与光翼管理共用；缓存 v259" },
   { date: "2026-12-16", title: "2026.12.16.10 解锁目标计算器", detail: "勾选物品/先祖节点跨来源汇总蜡烛/爱心/升华/季蜡等总花费，减库存算还差多少与天数，活动商店条目可自定义；缓存 v258" },
