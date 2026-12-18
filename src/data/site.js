@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v270",
-  appVersion: "2026.12.18.2",
+  version: "v271",
+  appVersion: "2026.12.18.3",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,7 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
-  { date: "2026-12-18", title: "2026.12.18.2 光崽档案卡", detail: "身高页加光崽档案卡（粘贴o=链接/上传二维码截图，当前身高+S/H+理论极值+9槽装扮，导出PNG，国服国际服同格式）；每日任务加历史查询（skydata archive）与大蜡烛轮替预测/API不一致警告；游戏内商店价目+礼包改运行时拉 skydata shop.json/iap.json（本地快照兜底），礼包状态徽章（在售/即将开始/常驻/已结束）+GMT+8时刻；活动与商店补宴会节2026实例（12-18→2027-01-07）、礼包计数0修复；缓存 v270" },
+  { date: "2026-12-18", title: "2026.12.18.3 光崽档案卡", detail: "身高页加光崽档案卡（粘贴o=链接/上传二维码截图，当前身高+S/H+理论极值+9槽装扮，导出PNG，国服国际服同格式）；每日任务加历史查询（skydata archive）与大蜡烛轮替预测/API不一致警告；游戏内商店价目+礼包改运行时拉 skydata shop.json/iap.json（本地快照兜底），礼包状态徽章（在售/即将开始/常驻/已结束）+GMT+8时刻；活动与商店补宴会节2026实例（12-18→2027-01-07）、礼包计数0修复；档案卡 MIN/MAX 进度条方向修正、S/H 与理论极值 5 位小数、导出 PNG 补进度条与时间；缓存 v271" },
   { date: "2026-12-17", title: "2026.12.17.8 价格表id错位修正", detail: "价格表8条id错位修正：向日葵连衣裙150点/向日葵领结50点/向日葵发箍10点/四叶草发饰20点/腮红面饰23票/时尚蓬松外套$12.99/时尚蝴蝶发夹$4.99归位正确物品，峡谷长老面饰重复价格条目删除，时尚蝴蝶结领结与时尚紫斗篷不再挂错价；缓存 v268" },
   { date: "2026-12-17", title: "2026.12.17.7 白色睫毛来源修正", detail: "白色睫毛面具来源分服务器写清（国际服露营日礼包/国服儿童节回归童真礼包），三条重复条目合并为一条；梵高季毕业礼4件（发型/斗篷/茶桌/吊坠）中文名统一带「终极」；缓存 v267" },
   { date: "2026-12-17", title: "2026.12.17.6 毕业礼并入已绝版", detail: "按用户口径毕业礼/吊坠100件并入「已绝版」（共111件），联动限定未返场46件保留单独档；缓存 v266" },
