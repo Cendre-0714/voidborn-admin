@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v277",
-  appVersion: "2026.12.23.2",
+  version: "v278",
+  appVersion: "2026.12.23.3",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -25,10 +25,11 @@ const MODULE_DESC = {
 }
 
 export const MODULES = [
-  "account","bingo","calendar","calendar-sub","changelog","cn-events","companion","coord-diary","creations","daily-check","daily-quest","data-transfer","emote","event-shop","friends","friendship-tree","friendship-tree-generator","height","in-game-shop","item","lab","map","music","outfit-catalog","planner","price-compare","profile","recap","season-calc","shards","share","shared","shop","sky-strings","spirit-catalog","star-candle","tai-card","tai-info","tai-nomacan","tai-nomacan-pro","tai-revisit","tai-score","timeline","titles","wings","wish-plan",
+  "account","bingo","calendar","calendar-sub","changelog","cn-events","companion","coord-diary","creations","daily-check","daily-quest","data-transfer","emote","event-shop","friends","friendship-tree","friendship-tree-generator","height","in-game-shop","item","lab","map","me","music","outfit-catalog","planner","price-compare","profile","recap","season-calc","shards","share","shared","shop","sky-strings","spirit-catalog","star-candle","tai-card","tai-info","tai-nomacan","tai-nomacan-pro","tai-revisit","tai-score","timeline","titles","wings","wish-plan",
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-23", title: "2026.12.23.3 个人页（我）", detail: "新增个人页：未登录头像+Google 登录按钮、三格统计（物品持有/上次同步/数据状态）、云同步（合言葉加密）/数据引継ぎ/主题与设置列表；登录后显示头像昵称邮箱、按钮变已登录·退出、云同步区展开上传/恢复；导航加「我」入口；缓存 v278" },
   { date: "2026-12-23", title: "2026.12.23.2 云同步开通", detail: "数据引継ぎ加云同步：Google 登录+Drive appDataFolder 存合言葉加密包（自研 AES-GCM+PBKDF2），加密包导出/导入离线可用，Google Client ID 已填开通（同意屏幕测试状态，仅测试用户可登录，正式发布后所有人可用）；跟进 tai-hub 12.22.4（数据类仅先祖树 0.35.5，Voidborn 树为超集未替换）；缓存 v277" },
   { date: "2026-12-22", title: "2026.12.22.1 日历页实时活动修复", detail: "日历页「实时·即将结束/开始」段靠 skyevent label.cn 过滤、实测全量未翻译导致永远为空，改自家活动名映射（与 skyintl-bot 同表，未映射不露内部名），抽纯函数 pickLiveEvents 并加真实数据形状回归测试；缓存 v275" },
   { date: "2026-12-21", title: "2026.12.21.1 光崽档案卡", detail: "身高页加光崽档案卡（粘贴o=链接/上传二维码截图，当前身高+S/H+理论极值+9槽装扮，导出PNG，国际服o=）；每日任务加历史查询（skydata archive）与大蜡烛轮替预测/API不一致警告；游戏内商店价目+礼包改运行时拉 skydata shop.json/iap.json（本地快照兜底），礼包状态徽章（在售/即将开始/常驻/已结束）+GMT+8时刻；活动与商店补宴会节2026实例（12-18→2027-01-07）、礼包计数0修复；档案卡 MIN/MAX 进度条方向修正、S/H 与理论极值 5 位小数、导出 PNG 补进度条与时间；档案卡加藏宝阁链接解析（国服：粘贴equip链接直读S/H/毕业季/无翼，接口无CORS头走公开代理兜底），修正国服指引（国服没有外观二维码）；身高仪更新至 1.0.7 冻结版（界面保留、远程配置/公告/版本检查已剥、零远程请求，后续自维护）；身高卡图拆分外置恢复原清晰度（64 张内嵌图拆 height/cards/ 62 个文件、去重 2 张、选中模板才加载）、隐私政策第 8 章改零远程请求口径（删 version.json/Cloudflare Web Analytics 说法）；活动与商店+游戏内商店/礼包加 60 秒定时重渲染，跨 16:00 自动翻状态不用手动刷新；缓存 v274" },
