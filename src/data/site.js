@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v278",
-  appVersion: "2026.12.23.3",
+  version: "v279",
+  appVersion: "2026.12.23.4",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/zhiyi799/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-23", title: "2026.12.23.4 个人页登录态修复", detail: "登录态判定改严：只有未过期 access token 才显示已登录，过期清 token/会话回未登录，Drive/userinfo 401 同样清理；GIS 登录强制 select_account 弹账号选择（此前已授权+浏览器已登录 Google 会静默发 token、看不到登录页直接变已登录）；上传/恢复前 ensureSignedIn 统一会话；缓存 v279" },
   { date: "2026-12-23", title: "2026.12.23.3 个人页（我）", detail: "新增个人页：未登录头像+Google 登录按钮、三格统计（物品持有/上次同步/数据状态）、云同步（合言葉加密）/数据引継ぎ/主题与设置列表；登录后显示头像昵称邮箱、按钮变已登录·退出、云同步区展开上传/恢复；导航加「我」入口；缓存 v278" },
   { date: "2026-12-23", title: "2026.12.23.2 云同步开通", detail: "数据引継ぎ加云同步：Google 登录+Drive appDataFolder 存合言葉加密包（自研 AES-GCM+PBKDF2），加密包导出/导入离线可用，Google Client ID 已填开通（同意屏幕测试状态，仅测试用户可登录，正式发布后所有人可用）；跟进 tai-hub 12.22.4（数据类仅先祖树 0.35.5，Voidborn 树为超集未替换）；缓存 v277" },
   { date: "2026-12-22", title: "2026.12.22.1 日历页实时活动修复", detail: "日历页「实时·即将结束/开始」段靠 skyevent label.cn 过滤、实测全量未翻译导致永远为空，改自家活动名映射（与 skyintl-bot 同表，未映射不露内部名），抽纯函数 pickLiveEvents 并加真实数据形状回归测试；缓存 v275" },
