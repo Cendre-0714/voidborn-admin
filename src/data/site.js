@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v286",
-  appVersion: "2026.12.28.4",
+  version: "v287",
+  appVersion: "2026.12.28.5",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/Cendre-0714/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-28", title: "2026.12.28.5 手机兑换树三列+呼唤声波图标", detail: "手机窄屏兑换树列宽改1fr均分、节点随屏缩放，三列完整可见（此前只剩一列）；哼唱怯懦学员呼唤图标换兑换图声波+蜜蜂，Call兜底图标铃铛改声波；手机390四树逐棵截图数节点12/12/13/12、桌面1280不变；缓存 v287" },
   { date: "2026-12-28", title: "2026.12.28.4 兑换树弹窗正居中+液态玻璃动效", detail: "先祖兑换树弹窗改 grid 正居中、卡片限高88dvh露出上下边距（此前撑满全高看不出居中，几何偏差本为0）；加 iOS Liquid Glass 弹簧入场（omega16/zeta0.6近似）与按钮/卡片按压反馈0.935，reduced-motion降级；桌面1280/手机390真渲染截图+像素差验证；缓存 v286" },
   { date: "2026-12-28", title: "2026.12.28.3 先祖图鉴加载失败修复", detail: "汇聚季格子型兑换树链接成环致布局计算无限递归、整个先祖图鉴打不开（动作节点不见），加访问守卫修复并加回归测试；四树总价115/115/75/97与兑换图一致；缓存 v285" },
   { date: "2026-12-25", title: "2026.12.25.3 工坊方块拆分+冰家具+钢琴分类", detail: "跟进 tai-hub 2026-12-24 与 SkyGame-Data 1.5.14：筑巢工坊第12週的方块与常设石制宽方块是游戏内两个物品（同名同图标），图鉴新增 large_placeable_141 石制宽方块（横长）9蜡烛、週替表第12週改指新条目，价格/读音/planner（Stone Small Cube）同步补齐；已有持有记录留在常设条目；另补圣なる星の日々冰家具4件（冰单人床24/冰玄关桌14/冰厨房烤箱21/冰侧边沙发12蜡烛，tai-hub 追随）；planner 初阶立式钢琴分类 Prop→Furniture（SkyGame-Data 1.5.14，图鉴侧不变）；缓存 v282" },
