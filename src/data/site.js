@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v282",
-  appVersion: "2026.12.25.3",
+  version: "v283",
+  appVersion: "2026.12.28.1",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/Cendre-0714/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-28", title: "2026.12.28.1 tai-hub 12-26~28 同步", detail: "跟进 tai-hub：通知加每周三 weekly 确认（暴风眼重生/染料交换所/筑巢工坊，染料与工坊周五重置，做完/不做+设置恢复）；本周宾果通知加「不显示」按钮、设置可恢复；季节结束通知按钮改到先祖树管理；再访候选加祝祭旋舞家（12/31-1/4 预测，12/30 确定）；8 类物品排序修正（按物品名对齐，cape_189/outfit_145 等 id 分叉已逐件核，真珠号在 Voidborn 为 portable_item_066 跨类未挪）；英文星蜡烛表记 Star Candles 修正与季节蜡烛混淆；缓存 v283" },
   { date: "2026-12-25", title: "2026.12.25.3 工坊方块拆分+冰家具+钢琴分类", detail: "跟进 tai-hub 2026-12-24 与 SkyGame-Data 1.5.14：筑巢工坊第12週的方块与常设石制宽方块是游戏内两个物品（同名同图标），图鉴新增 large_placeable_141 石制宽方块（横长）9蜡烛、週替表第12週改指新条目，价格/读音/planner（Stone Small Cube）同步补齐；已有持有记录留在常设条目；另补圣なる星の日々冰家具4件（冰单人床24/冰玄关桌14/冰厨房烤箱21/冰侧边沙发12蜡烛，tai-hub 追随）；planner 初阶立式钢琴分类 Prop→Furniture（SkyGame-Data 1.5.14，图鉴侧不变）；缓存 v282" },
   { date: "2026-12-23", title: "2026.12.23.4 个人页登录态修复", detail: "登录态判定改严：只有未过期 access token 才显示已登录，过期清 token/会话回未登录，Drive/userinfo 401 同样清理；GIS 登录强制 select_account 弹账号选择（此前已授权+浏览器已登录 Google 会静默发 token、看不到登录页直接变已登录）；上传/恢复前 ensureSignedIn 统一会话；缓存 v279" },
   { date: "2026-12-23", title: "2026.12.23.3 个人页（我）", detail: "新增个人页：未登录头像+Google 登录按钮、三格统计（物品持有/上次同步/数据状态）、云同步（合言葉加密）/数据引継ぎ/主题与设置列表；登录后显示头像昵称邮箱、按钮变已登录·退出、云同步区展开上传/恢复；导航加「我」入口；缓存 v278" },
