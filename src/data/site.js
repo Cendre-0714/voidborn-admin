@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v287",
-  appVersion: "2026.12.28.5",
+  version: "v288",
+  appVersion: "2026.12.28.6",
   url: "https://hly-0601.github.io/voidborn/",
   repo: "https://github.com/HLY-0601/voidborn",
   adminRepo: "https://github.com/Cendre-0714/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-28", title: "2026.12.28.6 呼唤图标缓存击穿", detail: "哼唱怯懦学员呼唤图标同名覆盖后被 SW/浏览器缓存挡住、设备不变，引用加 ?v=2 版本参数（emote 数据+planner icons 两处）绕过缓存；线上新图标 URL 19988 字节与本地一致；缓存 v288" },
   { date: "2026-12-28", title: "2026.12.28.5 手机兑换树三列+呼唤声波图标", detail: "手机窄屏兑换树列宽改1fr均分、节点随屏缩放，三列完整可见（此前只剩一列）；哼唱怯懦学员呼唤图标换兑换图声波+蜜蜂，Call兜底图标铃铛改声波；手机390四树逐棵截图数节点12/12/13/12、桌面1280不变；缓存 v287" },
   { date: "2026-12-28", title: "2026.12.28.4 兑换树弹窗正居中+液态玻璃动效", detail: "先祖兑换树弹窗改 grid 正居中、卡片限高88dvh露出上下边距（此前撑满全高看不出居中，几何偏差本为0）；加 iOS Liquid Glass 弹簧入场（omega16/zeta0.6近似）与按钮/卡片按压反馈0.935，reduced-motion降级；桌面1280/手机390真渲染截图+像素差验证；缓存 v286" },
   { date: "2026-12-28", title: "2026.12.28.3 先祖图鉴加载失败修复", detail: "汇聚季格子型兑换树链接成环致布局计算无限递归、整个先祖图鉴打不开（动作节点不见），加访问守卫修复并加回归测试；四树总价115/115/75/97与兑换图一致；缓存 v285" },
