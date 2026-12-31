@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v292",
-  appVersion: "2026.12.31.3",
+  version: "v293",
+  appVersion: "2026.12.31.4",
   url: "https://nukumori-0741.github.io/voidborn/",
   repo: "https://github.com/Nukumori-0741/voidborn",
   adminRepo: "https://github.com/Cendre-0714/voidborn-admin",
@@ -29,6 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
+  { date: "2026-12-31", title: "2026.12.31.4 v293 价格贴边与子页标题修复", detail: "商店长价格加右内边距/字号微调不贴卡片右缘（逐个长价格组核）；浏览器标签标题全路由随中文界面本地化（50 路由+物品分类13+花费/全部物品，中文界面出中文标题）；82 项测试，桌面/手机真渲染验收；缓存 v293" },
   { date: "2026-12-31", title: "2026.12.31.3 v292 实查修复", detail: "白物品图底再加深+描边阴影、弹窗改回屏幕正中间、底部快捷栏统一悬浮胶囊、活动头图失败回退头文字、英文断词与价格一行、显示设置标签加宽、中文界面日文残留本地化、更新履历说明不截断；82 项测试全过，桌面/手机真渲染验收；缓存 v292" },
   { date: "2026-12-31", title: "2026.12.31.2 北欧峡湾UI全站刷新+道具回能速度", detail: "skydata 大改（数据对照 history 12-30 起、任务统计 quest_stats、archive 存 ids、密集版）/ skyiap v2.0 酬宾商店 loyalty.json / skyevent schedule 30 分钟排程三边核对：每日任务接 quest_stats 显示出现次数/最近/平均间隔、历史查询显示 archive ids；商店礼包卡补 Tier/可赠送/平台/内容物，礼包页末尾加 skyiap 酬宾兑换品 4 件（10/20/50/150 点）；日历 schedule 格式未变、直连照旧；82 项测试全过，桌面1280/手机390拦截上游数据真渲染 0 JS 错误；缓存 v291；同日追加 A 北欧峡湾密集编辑全站 UI（tokens 换色+fjord.css 版式层，商店密集格子图底加深、每日/首页新版式、深色同色系深版）与道具回能速度页 #/recharge（25 件按秒数快到慢，0.36.0）；57 路由桌面1280/手机390真渲染 114 截图 0 JS 错误，82 项测试全过" },
   { date: "2026-12-30", title: "2026.12.30.1 祝祭旋舞家确定来访", detail: "跟进 tai-hub 2026-12-30（9057b8f）：下次复刻先祖祝祭旋舞家（日本时间12/31 17:00〜1/4 16:59）由最有力候选改确定来访，再访数据 visits 追加该窗口、PREDICTED_VISITS 清空；物品/心愿/通知的复刻周期锚点同步改该先祖与发型/服装/旗帜三件（hairstyle_048/outfit_071/large_placeable_003，此前停在11月思虑座长）；SkyGame-Data 仍1.5.14未动；82项测试全过，桌面1280/手机390真渲染确认下次预定2026/12/31–2027/1/4无预测字样；缓存 v289" },
