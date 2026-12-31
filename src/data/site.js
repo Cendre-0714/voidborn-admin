@@ -3,8 +3,8 @@ export const SITE = {
   name: "Voidborn",
   en: "voidborn",
   operator: "KIYA",
-  version: "v290",
-  appVersion: "2026.12.31.1",
+  version: "v291",
+  appVersion: "2026.12.31.2",
   url: "https://nukumori-0741.github.io/voidborn/",
   repo: "https://github.com/Nukumori-0741/voidborn",
   adminRepo: "https://github.com/Cendre-0714/voidborn-admin",
@@ -29,7 +29,7 @@ export const MODULES = [
 ].map((id) => ({ id, path: "features/" + id, desc: MODULE_DESC[id] || "" }))
 
 export const CHANGELOG = [
-  { date: "2026-12-31", title: "2026.12.31.1 skydata/skyiap/skyevent 追随", detail: "skydata 大改（数据对照 history 12-30 起、任务统计 quest_stats、archive 存 ids、密集版）/ skyiap v2.0 酬宾商店 loyalty.json / skyevent schedule 30 分钟排程三边核对：每日任务接 quest_stats 显示出现次数/最近/平均间隔、历史查询显示 archive ids；商店礼包卡补 Tier/可赠送/平台/内容物，礼包页末尾加 skyiap 酬宾兑换品 4 件（10/20/50/150 点）；日历 schedule 格式未变、直连照旧；82 项测试全过，桌面1280/手机390拦截上游数据真渲染 0 JS 错误；缓存 v290" },
+  { date: "2026-12-31", title: "2026.12.31.2 北欧峡湾UI全站刷新+道具回能速度", detail: "skydata 大改（数据对照 history 12-30 起、任务统计 quest_stats、archive 存 ids、密集版）/ skyiap v2.0 酬宾商店 loyalty.json / skyevent schedule 30 分钟排程三边核对：每日任务接 quest_stats 显示出现次数/最近/平均间隔、历史查询显示 archive ids；商店礼包卡补 Tier/可赠送/平台/内容物，礼包页末尾加 skyiap 酬宾兑换品 4 件（10/20/50/150 点）；日历 schedule 格式未变、直连照旧；82 项测试全过，桌面1280/手机390拦截上游数据真渲染 0 JS 错误；缓存 v291；同日追加 A 北欧峡湾密集编辑全站 UI（tokens 换色+fjord.css 版式层，商店密集格子图底加深、每日/首页新版式、深色同色系深版）与道具回能速度页 #/recharge（25 件按秒数快到慢，0.36.0）；57 路由桌面1280/手机390真渲染 114 截图 0 JS 错误，82 项测试全过" },
   { date: "2026-12-30", title: "2026.12.30.1 祝祭旋舞家确定来访", detail: "跟进 tai-hub 2026-12-30（9057b8f）：下次复刻先祖祝祭旋舞家（日本时间12/31 17:00〜1/4 16:59）由最有力候选改确定来访，再访数据 visits 追加该窗口、PREDICTED_VISITS 清空；物品/心愿/通知的复刻周期锚点同步改该先祖与发型/服装/旗帜三件（hairstyle_048/outfit_071/large_placeable_003，此前停在11月思虑座长）；SkyGame-Data 仍1.5.14未动；82项测试全过，桌面1280/手机390真渲染确认下次预定2026/12/31–2027/1/4无预测字样；缓存 v289" },
   { date: "2026-12-28", title: "2026.12.28.6 呼唤图标缓存击穿", detail: "哼唱怯懦学员呼唤图标同名覆盖后被 SW/浏览器缓存挡住、设备不变，引用加 ?v=2 版本参数（emote 数据+planner icons 两处）绕过缓存；线上新图标 URL 19988 字节与本地一致；缓存 v288" },
   { date: "2026-12-28", title: "2026.12.28.5 手机兑换树三列+呼唤声波图标", detail: "手机窄屏兑换树列宽改1fr均分、节点随屏缩放，三列完整可见（此前只剩一列）；哼唱怯懦学员呼唤图标换兑换图声波+蜜蜂，Call兜底图标铃铛改声波；手机390四树逐棵截图数节点12/12/13/12、桌面1280不变；缓存 v287" },
